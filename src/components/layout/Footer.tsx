@@ -23,7 +23,7 @@ export default function Footer() {
               <span className="font-display font-bold text-xl text-gold-400">NAMAZI</span>
             </div>
             <p className="text-primary-300 text-sm leading-relaxed mb-6">
-              The digital bridge between the masjid and the community. Free on Android · iPhone coming soon.
+              The digital bridge between the masjid and the community. Free on Android and iPhone.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <AppStoreBadge store="apple" href={APP_STORE_URL} />

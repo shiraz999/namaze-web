@@ -1,6 +1,6 @@
 import { QRCodeSVG } from 'qrcode.react'
 
-// Points at /download, which redirects Android to Google Play and iOS to /ios-app.
+// Points at /download, which redirects Android to /android-app and iOS to /ios-app (each forwards to its store).
 // ?src=qr lets /download count QR scans separately from regular link clicks.
 const DOWNLOAD_URL = 'https://namazi-app.com/download?src=qr'
 
@@ -47,7 +47,7 @@ export default function DownloadQR() {
               </span>
               <span className="flex items-center gap-1.5 text-gray-500">
                 <span className="w-5 h-5 rounded-full bg-primary-100 flex items-center justify-center text-xs">✓</span>
-                iPhone → Coming soon
+                iPhone → App Store
               </span>
             </div>
           </div>

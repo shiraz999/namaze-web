@@ -11,7 +11,7 @@ export const faqs: FaqItem[] = [
   {
     question: 'Is NAMAZI available on iPhone?',
     answer:
-      'NAMAZI is available on Android through Google Play today. The iPhone version is coming soon to the Apple App Store.',
+      'Yes. NAMAZI is available on iPhone through the Apple App Store, and on Android through Google Play. On the App Store it is currently available in India.',
   },
   {
     question: 'How does auto-silent at the masjid work?',

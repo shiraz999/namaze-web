@@ -6,11 +6,6 @@ export interface RoadmapItem {
 
 export const roadmapItems: RoadmapItem[] = [
   {
-    icon: '🍎',
-    title: 'iPhone App',
-    description: 'NAMAZI on the Apple App Store, so every iPhone user can stay connected to their masjid.',
-  },
-  {
     icon: '🌙',
     title: 'Ramadan Tools',
     description: 'Sehri and Iftar times, Taraweeh schedules, and Khatamul-Quran tracking.',
